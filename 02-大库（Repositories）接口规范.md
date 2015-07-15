@@ -98,6 +98,33 @@
 }
 ```
 
+### 创建大库
+
+只有超管才能创建大库。创建时需要用户提供大库名称、别名和所有者，名称和别名均不可重复。
+
+    POST /repositories
+
+**Parameters**
+
+名称        |类型    |描述
+:-----------|:-------|:--
+`name`      |`string` |大库名称
+`alias`     |`string` |大库别名
+`owner`     |`string` |大库所有者的 `userId`
+
+### 删除单个大库
+
+    DELETE /repositories/:repoId
+    
+**Response**
+
+```json
+{
+    "ret": true,
+    "data": null
+}
+```
+
 ### 更新单个大库
 
 更新大库的操作发生在管理员审核图标入库阶段，届时会将管理员输入的图标的 `tags` 与 `name` 作为图标最后确定的值，并给图标生成唯一的 `font_class` 与 `code` ，并将图标状态更改为 `status: 20`，此操作详见审核接口。
