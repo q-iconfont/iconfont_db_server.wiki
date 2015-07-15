@@ -45,14 +45,14 @@
 
 名称        |类型    |描述
 :-----------|:-------|:--
-`repository`|`number`|大库id
+`repoId`    |`number`|大库id
 `icons`     |`array` |图标数组
     
 **Input Example**
 
 ```json
 {
-    "repository": 3,
+    "repoId": 3,
     "icons": [
         {
             "name": "呵呵",
