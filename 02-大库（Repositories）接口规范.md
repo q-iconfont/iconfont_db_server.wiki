@@ -4,7 +4,7 @@
 
 ### 获取全部大库
 
-在获取大库集合时同时返回大库的管理员，在 `owner` 参数里。
+在获取大库集合时同时返回大库的管理员，在 `admin` 参数里。
 
     GET /repositories 
 
@@ -18,7 +18,7 @@
             "id": 1,
             "name": "3w",
             "alias": "www",
-            "owner": 1,
+            "admin": 1,
             "icons": [
                 {
                     "id": 1,
@@ -56,7 +56,7 @@
 :-----------|:-------|:--
 `name`      |`string` |大库名称
 `alias`     |`string` |大库别名
-`owner`     |`string` |大库所有者的 `userId`
+`admin`     |`string` |大库所有者的 `userId`
 
 ### 获取单个大库
 
@@ -73,7 +73,7 @@
         "id": 1,
         "name": "3w",
         "alias": "www",
-        "owner": 1,
+        "admin": 1,
         "icons": [
             {
                 "id": 1,
@@ -97,20 +97,6 @@
     }
 }
 ```
-
-### 创建大库
-
-只有超管才能创建大库。创建时需要用户提供大库名称、别名和所有者，名称和别名均不可重复。
-
-    POST /repositories
-
-**Parameters**
-
-名称        |类型    |描述
-:-----------|:-------|:--
-`name`      |`string` |大库名称
-`alias`     |`string` |大库别名
-`owner`     |`string` |大库所有者的 `userId`
 
 ### 删除单个大库
 
