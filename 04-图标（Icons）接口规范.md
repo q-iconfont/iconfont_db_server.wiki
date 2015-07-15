@@ -73,7 +73,6 @@
         "id": 3,
         "name": "系统应用",
         "alias": "ops",
-        "owner": null,
         "admin": 1,
         "icons": [
             {
