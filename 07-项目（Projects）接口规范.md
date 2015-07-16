@@ -31,6 +31,8 @@
 
 ### 获取全部项目
 
+本接口只能获取项目基本信息（只有名称），其中字段名称叫 `Organization`。
+
     GET /user/projects
 
 **Response**
