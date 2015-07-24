@@ -120,7 +120,12 @@
         "apply_time": "2015-07-15T11:17:19.000Z",
         "status": 10,
         "uploader": 1,
-        "repository_id": 3
+        "repository_id": 3,
+        "user": {
+            "id": 1,
+            "name": "minghao.yu",
+            "actor": 2
+        }
     }
 }
 ```
