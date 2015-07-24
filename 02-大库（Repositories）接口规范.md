@@ -23,15 +23,7 @@
                 {
                     "id": 1,
                     "name": "h呵呵",
-                    "font_class": "www-hehe1",
-                    "tags": "嗯嗯",
-                    "code": 61440,
-                    "file_name": null,
-                    "create_time": "2015-07-03T13:13:05.000Z",
-                    "apply_time": "2015-07-03T13:13:05.000Z",
-                    "status": 20,
-                    "uploader": 1,
-                    "repository_id": 1
+                    "code": 61440
                 }
             ],
             "user": {
@@ -60,7 +52,7 @@
 
 ### 获取单个大库
 
-使用大库的 `id` 来获取唯一大库信息。
+使用大库的 `id` 来获取唯一大库信息。其中每个图标会带有收藏者 `Collector` 字段，该字段是一个数组。如果当前登录用户为收藏者，该字段会存放当前用户的 `id`，否则为空数组。
 
     GET /repositories/:repoId
     
@@ -78,15 +70,8 @@
             {
                 "id": 1,
                 "name": "h呵呵",
-                "font_class": "www-hehe1",
-                "tags": "嗯嗯",
                 "code": 61440,
-                "file_name": null,
-                "create_time": "2015-07-03T13:13:05.000Z",
-                "apply_time": null,
-                "status": 20,
-                "uploader": 1,
-                "repository_id": 1
+                "Collector": []
             }
         ],
         "user": {
